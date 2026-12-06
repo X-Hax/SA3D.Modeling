@@ -201,8 +201,8 @@ namespace SA3D.Modeling.Structs
 			set
 			{
 				RedF = value.X;
-				BlueF = value.Y;
-				GreenF = value.Z;
+				GreenF = value.Y;
+				BlueF = value.Z;
 				AlphaF = value.W;
 			}
 		}
