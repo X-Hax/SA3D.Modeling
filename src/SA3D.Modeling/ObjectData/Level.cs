@@ -195,7 +195,7 @@ namespace SA3D.Modeling.ObjectData
 		/// <summary>
 		/// Format of the landtable
 		/// </summary>
-		public Format Format { get; private set; }
+		public Format Format { get; set; }
 
 		#endregion
 
