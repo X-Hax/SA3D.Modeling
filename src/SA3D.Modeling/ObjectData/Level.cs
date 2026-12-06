@@ -221,11 +221,25 @@ namespace SA3D.Modeling.ObjectData
 				return;
 			}
 
-			LevelModel[] newOrder = [.. Models.OrderByDescending(x => x.SA2SurfaceAttributes.HasFlag(SA2SurfaceAttributes.Visible))];
+			LevelModel[] originalModels = (LevelModel[])Models.Array.Clone();
 
-			for(int i = 0; i < newOrder.Length; i++)
+			int index = 0;
+			for(int i = 0; i < originalModels.Length; i++)
 			{
-				Models[i] = newOrder[i];
+				if(originalModels[i].SA2SurfaceAttributes.HasFlag(SA2SurfaceAttributes.Visible))
+				{
+					Models[index] = originalModels[i];
+					index++;
+				}
+			}
+
+			for(int i = 0; i < originalModels.Length; i++)
+			{
+				if(!originalModels[i].SA2SurfaceAttributes.HasFlag(SA2SurfaceAttributes.Visible))
+				{
+					Models[index] = originalModels[i];
+					index++;
+				}
 			}
 		}
 
