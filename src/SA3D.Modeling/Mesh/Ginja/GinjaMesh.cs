@@ -24,7 +24,10 @@ namespace SA3D.Modeling.Mesh.Ginja
 	[JsonConverter(typeof(JsonConverter))]
 	public sealed class GinjaMesh : MeshData
 	{
-		internal class JsonConverter : ChildJsonObjectConverter<MeshFormat, GinjaMesh, MeshData>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : ChildJsonObjectConverter<MeshFormat, GinjaMesh, MeshData>
 		{
 			private const string _vertexData = nameof(VertexData);
 			private const string _opaqueMeshes = nameof(OpaqueMeshes);

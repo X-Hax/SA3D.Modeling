@@ -16,7 +16,10 @@ namespace SA3D.Modeling.Mesh.Ginja.Structs
 	[JsonConverter(typeof(JsonConverter))]
 	public struct GinjaCorner : IEquatable<GinjaCorner>
 	{
-		private class JsonConverter : SimpleJsonObjectConverter<GinjaCorner>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : SimpleJsonObjectConverter<GinjaCorner>
 		{
 			private const string _positionMatrixIDIndex = nameof(PositionMatrixIDIndex);
 			private const string _positionIndex = nameof(PositionIndex);

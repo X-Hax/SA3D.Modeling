@@ -8,8 +8,12 @@ namespace SA3D.Modeling.File.MetaData.Blocks
 	[JsonConverter(typeof(JsonConverter))]
 	public sealed class DescriptionMetaDataBlock : StringMetaDataBlock
 	{
-		internal class JsonConverter : Base2JsonConverter<DescriptionMetaDataBlock>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : Base2JsonConverter<DescriptionMetaDataBlock>
 		{
+			/// <inheritdoc/>
 			protected override bool CheckTypeMatches(MetaDataBlockType key)
 			{
 				return key == MetaDataBlockType.Description;

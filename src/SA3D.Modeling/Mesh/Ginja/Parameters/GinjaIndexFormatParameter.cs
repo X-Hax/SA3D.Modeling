@@ -13,7 +13,10 @@ namespace SA3D.Modeling.Mesh.Ginja.Parameters
 	[JsonConverter(typeof(JsonConverter))]
 	public struct GinjaIndexFormatParameter : IGinjaParameter
 	{
-		internal class JsonConverter : ChildJsonObjectConverter<GinjaParameterType, GinjaIndexFormatParameter, IGinjaParameter>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : ChildJsonObjectConverter<GinjaParameterType, GinjaIndexFormatParameter, IGinjaParameter>
 		{
 			private const string _indexFormat = nameof(IndexFormat);
 

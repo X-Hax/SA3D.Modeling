@@ -13,7 +13,10 @@ namespace SA3D.Modeling.Structs
 	[JsonConverter(typeof(JsonConverter))]
 	public partial struct Color : IEquatable<Color>, IBinarySerializable<ColorIOType>
 	{
-		private class JsonConverter : JsonConverter<Color>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : JsonConverter<Color>
 		{
 			/// <inheritdoc/>
 			public override Color Read(ref Utf8JsonReader reader, Type typeToConvert, JsonSerializerOptions options)

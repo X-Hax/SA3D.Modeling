@@ -20,8 +20,12 @@ namespace SA3D.Modeling.File.MetaData
 	[JsonConverter(typeof(JsonConverter))]
 	public sealed class MetaDataBlocks : IBinarySerializable<MetaDataIOContext>
 	{
-		private class JsonConverter : JsonConverter<MetaDataBlocks>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : JsonConverter<MetaDataBlocks>
 		{
+			/// <inheritdoc/>
 			public override MetaDataBlocks? Read(ref Utf8JsonReader reader, Type typeToConvert, JsonSerializerOptions options)
 			{
 				if(reader.TokenType != JsonTokenType.StartArray)
@@ -35,6 +39,7 @@ namespace SA3D.Modeling.File.MetaData
 				};
 			}
 
+			/// <inheritdoc/>
 			public override void Write(Utf8JsonWriter writer, MetaDataBlocks value, JsonSerializerOptions options)
 			{
 				JsonSerializer.Serialize(writer, value.Blocks, options);

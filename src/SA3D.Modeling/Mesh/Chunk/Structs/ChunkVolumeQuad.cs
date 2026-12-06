@@ -19,7 +19,10 @@ namespace SA3D.Modeling.Mesh.Chunk.Structs
 	[JsonConverter(typeof(JsonConverter))]
 	public struct ChunkVolumeQuad : IChunkVolumePolygon
 	{
-		private class JsonConverter : SimpleJsonObjectConverter<ChunkVolumeQuad>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : SimpleJsonObjectConverter<ChunkVolumeQuad>
 		{
 			private const string _indices = "Indices";
 			private const string _attributes = "Attributes";

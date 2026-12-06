@@ -23,7 +23,10 @@ namespace SA3D.Modeling.Mesh.Chunk.PolyChunks
 	[JsonConverter(typeof(JsonConverter))]
 	public sealed class VolumeChunk : SizedChunk
 	{
-		internal class JsonConverter : ChildJsonObjectConverter<PolyChunkType, VolumeChunk, PolyChunk>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : ChildJsonObjectConverter<PolyChunkType, VolumeChunk, PolyChunk>
 		{
 			private const string _attributes = nameof(Attributes);
 			private const string _polygons = nameof(Polygons);

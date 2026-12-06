@@ -11,7 +11,10 @@ namespace SA3D.Modeling.ObjectData
 	[JsonConverter(typeof(JsonConverter))]
 	public sealed partial class Node
 	{
-		private class JsonConverter : SimpleJsonObjectConverter<Node>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : SimpleJsonObjectConverter<Node>
 		{
 			private const string _label = nameof(Label);
 

@@ -21,7 +21,10 @@ namespace SA3D.Modeling.Mesh.Chunk.Structs
 	[JsonConverter(typeof(JsonConverter))]
 	public struct ChunkVertex : IEquatable<ChunkVertex>
 	{
-		private class JsonConverter : SimpleJsonObjectConverter<ChunkVertex>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : SimpleJsonObjectConverter<ChunkVertex>
 		{
 			private const string _position = nameof(Position);
 			private const string _normal = nameof(Normal);
@@ -357,6 +360,7 @@ namespace SA3D.Modeling.Mesh.Chunk.Structs
 		/// Returns the appropriate <see cref="ChunkVertex"/> read callback for the given <see cref="VertexChunkType"/>
 		/// </summary>
 		/// <param name="type">The type to get the read callback for</param>
+		/// <param name="context">Context with which to read</param>
 		/// <returns></returns>
 		/// <exception cref="ArgumentException"></exception>
 		public static Func<BinaryObjectReader, ChunkVertex> GetReadCallback(VertexChunkType type, IOContext context)
@@ -565,6 +569,7 @@ namespace SA3D.Modeling.Mesh.Chunk.Structs
 		/// Return the appropriate <see cref="ChunkVertex"/> write callback for the given <see cref="VertexChunkType"/>
 		/// </summary>
 		/// <param name="type">The type to get the write callback for</param>
+		/// <param name="context">IO Context with which to write</param>
 		/// <returns></returns>
 		/// <exception cref="ArgumentException"></exception>
 		public static Action<BinaryObjectWriter, ChunkVertex> GetWriteCallback(VertexChunkType type, IOContext context)

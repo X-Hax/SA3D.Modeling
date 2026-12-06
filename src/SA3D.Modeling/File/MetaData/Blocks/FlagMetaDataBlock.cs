@@ -8,8 +8,12 @@ namespace SA3D.Modeling.File.MetaData.Blocks
 	[JsonConverter(typeof(JsonConverter))]
 	public sealed class FlagMetaDataBlock : StringMetaDataBlock
 	{
-		internal class JsonConverter : Base2JsonConverter<FlagMetaDataBlock>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : Base2JsonConverter<FlagMetaDataBlock>
 		{
+			/// <inheritdoc/>
 			protected override bool CheckTypeMatches(MetaDataBlockType key)
 			{
 				return key == MetaDataBlockType.Flag;

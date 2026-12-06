@@ -15,7 +15,10 @@ namespace SA3D.Modeling.Mesh.Basic.Polygon
 	[JsonConverter(typeof(JsonConverter))]
 	public struct BasicTriangle : IBasicPolygon
 	{
-		private class JsonConverter : JsonConverter<BasicTriangle>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : JsonConverter<BasicTriangle>
 		{
 			/// <inheritdoc/>
 			public override BasicTriangle Read(ref Utf8JsonReader reader, Type typeToConvert, JsonSerializerOptions options)

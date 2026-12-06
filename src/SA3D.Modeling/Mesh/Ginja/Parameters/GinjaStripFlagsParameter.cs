@@ -13,7 +13,10 @@ namespace SA3D.Modeling.Mesh.Ginja.Parameters
 	[JsonConverter(typeof(JsonConverter))]
 	public struct GinjaStripFlagsParameter : IGinjaParameter
 	{
-		internal class JsonConverter : ChildJsonObjectConverter<GinjaParameterType, GinjaStripFlagsParameter, IGinjaParameter>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : ChildJsonObjectConverter<GinjaParameterType, GinjaStripFlagsParameter, IGinjaParameter>
 		{
 			private const string _channelCount = nameof(ChannelCount);
 			private const string _texGenCount = nameof(TexGenCount);

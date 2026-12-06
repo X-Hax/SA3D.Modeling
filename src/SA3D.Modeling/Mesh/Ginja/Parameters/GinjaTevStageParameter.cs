@@ -13,7 +13,10 @@ namespace SA3D.Modeling.Mesh.Ginja.Parameters
 	[JsonConverter(typeof(JsonConverter))]
 	public struct GinjaTevStageParameter : IGinjaParameter
 	{
-		internal class JsonConverter : ChildJsonObjectConverter<GinjaParameterType, GinjaTevStageParameter, IGinjaParameter>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : ChildJsonObjectConverter<GinjaParameterType, GinjaTevStageParameter, IGinjaParameter>
 		{
 			private const string _tevStage = nameof(TevStage);
 			private const string _texCoord = nameof(TexCoord);

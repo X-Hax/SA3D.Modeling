@@ -15,7 +15,10 @@ namespace SA3D.Modeling.Mesh.Ginja.Structs
 	[JsonConverter(typeof(JsonConverter))]
 	public struct GinjaPolygon : ICloneable
 	{
-		private class JsonConverter : SimpleJsonObjectConverter<GinjaPolygon>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : SimpleJsonObjectConverter<GinjaPolygon>
 		{
 			private const string _type = nameof(GinjaPolygon.Type);
 			private const string _corners = nameof(Corners);

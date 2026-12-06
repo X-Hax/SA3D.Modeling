@@ -14,7 +14,10 @@ namespace SA3D.Modeling.Mesh.Chunk.Structs
 	[JsonConverter(typeof(JsonConverter))]
 	public struct ChunkStrip : ICloneable
 	{
-		private class JsonConverter : SimpleJsonObjectConverter<ChunkStrip>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : SimpleJsonObjectConverter<ChunkStrip>
 		{
 			private const string _reversed = nameof(Reversed);
 			private const string _corners = nameof(Corners);

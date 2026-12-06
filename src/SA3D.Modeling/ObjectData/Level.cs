@@ -23,7 +23,10 @@ namespace SA3D.Modeling.ObjectData
 	[JsonConverter(typeof(JsonConverter))]
 	public sealed class Level : ILabel, IBinarySerializable<IOContext>
 	{
-		private class JsonConverter : SimpleJsonObjectConverter<Level>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : SimpleJsonObjectConverter<Level>
 		{
 			private const string _label = nameof(Label);
 			private const string _format = nameof(Format);

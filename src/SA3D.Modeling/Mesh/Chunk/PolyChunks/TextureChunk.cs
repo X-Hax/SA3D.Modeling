@@ -18,7 +18,10 @@ namespace SA3D.Modeling.Mesh.Chunk.PolyChunks
 	[JsonConverter(typeof(JsonConverter))]
 	public sealed class TextureChunk : PolyChunk
 	{
-		internal class JsonConverter : ChildJsonObjectConverter<PolyChunkType, TextureChunk, PolyChunk>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : ChildJsonObjectConverter<PolyChunkType, TextureChunk, PolyChunk>
 		{
 			private const string _mipmapDistanceMultiplier = nameof(MipmapDistanceMultiplier);
 			private const string _clampV = nameof(ClampV);

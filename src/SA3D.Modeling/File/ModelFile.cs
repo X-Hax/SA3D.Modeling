@@ -36,7 +36,10 @@ namespace SA3D.Modeling.File
 	[JsonConverter(typeof(JsonConverter))]
 	public sealed class ModelFile : IFileSerializable, IAsciiSerializable<AsciiIOContext>
 	{
-		private class JsonConverter : SimpleJsonObjectConverter<ModelFile>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : SimpleJsonObjectConverter<ModelFile>
 		{
 			private const string _njFile = nameof(NJFile);
 			private const string _format = nameof(Format);

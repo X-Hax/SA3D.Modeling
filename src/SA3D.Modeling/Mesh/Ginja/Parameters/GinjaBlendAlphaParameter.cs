@@ -13,7 +13,10 @@ namespace SA3D.Modeling.Mesh.Ginja.Parameters
 	[JsonConverter(typeof(JsonConverter))]
 	public struct GinjaBlendAlphaParameter : IGinjaParameter
 	{
-		internal class JsonConverter : ChildJsonObjectConverter<GinjaParameterType, GinjaBlendAlphaParameter, IGinjaParameter>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : ChildJsonObjectConverter<GinjaParameterType, GinjaBlendAlphaParameter, IGinjaParameter>
 		{
 			private const string _sourceAlpha = nameof(SourceAlpha);
 			private const string _destinationAlpha = nameof(DestinationAlpha);

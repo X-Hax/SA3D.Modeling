@@ -13,7 +13,10 @@ namespace SA3D.Modeling.Mesh.Basic
 	[JsonConverter(typeof(JsonConverter))]
 	public struct BasicMaterialAttributes
 	{
-		private class JsonConverter : SimpleJsonObjectConverter<BasicMaterialAttributes>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : SimpleJsonObjectConverter<BasicMaterialAttributes>
 		{
 			private const string _userAttributes = nameof(UserAttributes);
 			private const string _pickStatus = nameof(PickStatus);

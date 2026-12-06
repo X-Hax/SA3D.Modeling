@@ -23,7 +23,10 @@ namespace SA3D.Modeling.Mesh.Ginja
 	[JsonConverter(typeof(JsonConverter))]
 	public sealed class GinjaMeshSet : ICloneable, IBinarySerializable<GinjaIOContext>
 	{
-		private class JsonConverter : SimpleJsonObjectConverter<GinjaMeshSet>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : SimpleJsonObjectConverter<GinjaMeshSet>
 		{
 			private const string _parameters = nameof(Parameters);
 			private const string _polygons = nameof(Polygons);

@@ -18,7 +18,10 @@ namespace SA3D.Modeling.Mesh.Chunk.Structs
 	[JsonConverter(typeof(JsonConverter))]
 	public struct ChunkVolumeStrip : IChunkVolumePolygon
 	{
-		private class JsonConverter : SimpleJsonObjectConverter<ChunkVolumeStrip>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : SimpleJsonObjectConverter<ChunkVolumeStrip>
 		{
 			private const string _reversed = nameof(Reversed);
 			private const string _indices = nameof(Indices);

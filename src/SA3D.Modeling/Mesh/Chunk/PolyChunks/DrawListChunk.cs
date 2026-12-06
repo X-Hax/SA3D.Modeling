@@ -12,7 +12,10 @@ namespace SA3D.Modeling.Mesh.Chunk.PolyChunks
 	[JsonConverter(typeof(JsonConverter))]
 	public sealed class DrawListChunk : BitsChunk
 	{
-		internal class JsonConverter : ChildJsonObjectConverter<PolyChunkType, DrawListChunk, PolyChunk>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : ChildJsonObjectConverter<PolyChunkType, DrawListChunk, PolyChunk>
 		{
 			private const string _list = nameof(List);
 

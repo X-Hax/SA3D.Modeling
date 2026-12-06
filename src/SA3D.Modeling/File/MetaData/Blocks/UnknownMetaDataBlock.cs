@@ -15,7 +15,10 @@ namespace SA3D.Modeling.File.MetaData.Blocks
 	[JsonConverter(typeof(JsonConverter))]
 	public sealed class UnknownMetaDataBlock : MetaDataBlock
 	{
-		internal class JsonConverter : ChildJsonObjectConverter<MetaDataBlockType, UnknownMetaDataBlock, MetaDataBlock>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : ChildJsonObjectConverter<MetaDataBlockType, UnknownMetaDataBlock, MetaDataBlock>
 		{
 			/// <inheritdoc/>
 			protected override ParentJsonObjectConverter<MetaDataBlockType, MetaDataBlock> ParentConverter => BaseJsonConverter.instance;
@@ -23,7 +26,7 @@ namespace SA3D.Modeling.File.MetaData.Blocks
 			/// <inheritdoc/>
 			protected override ReadOnlyDictionary<string, PropertyDefinition> TargetPropertyDefinitions { get; } = new(new Dictionary<string, PropertyDefinition>());
 
-
+			/// <inheritdoc/>
 			protected override bool CheckTypeMatches(MetaDataBlockType key)
 			{
 				return key

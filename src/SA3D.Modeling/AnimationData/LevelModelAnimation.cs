@@ -18,7 +18,10 @@ namespace SA3D.Modeling.AnimationData
 	[JsonConverter(typeof(JsonConverter))]
 	public sealed class LevelModelAnimation : IBinarySerializable<IOContext>
 	{
-		private class JsonConverter : SimpleJsonObjectConverter<LevelModelAnimation>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : SimpleJsonObjectConverter<LevelModelAnimation>
 		{
 			private const string _frame = nameof(Frame);
 			private const string _step = nameof(Step);

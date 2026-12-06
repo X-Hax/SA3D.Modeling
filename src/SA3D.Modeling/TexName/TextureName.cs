@@ -16,7 +16,10 @@ namespace SA3D.Modeling.TexName
 	[JsonConverter(typeof(JsonConverter))]
 	public sealed class TextureName : IBinarySerializable, IAsciiSerializable
 	{
-		private class JsonConverter : SimpleJsonObjectConverter<TextureName>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : SimpleJsonObjectConverter<TextureName>
 		{
 			private const string _name = nameof(Name);
 			private const string _attributes = nameof(Attributes);

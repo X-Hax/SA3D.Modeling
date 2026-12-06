@@ -16,7 +16,10 @@ namespace SA3D.Modeling.Mesh.Basic
 	[JsonConverter(typeof(JsonConverter))]
 	public struct BasicMaterial : IBinarySerializable, IAsciiSerializable
 	{
-		private class JsonConverter : SimpleJsonObjectConverter<BasicMaterial>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : SimpleJsonObjectConverter<BasicMaterial>
 		{
 			private const string _diffuseColor = nameof(DiffuseColor);
 			private const string _specularColor = nameof(SpecularColor);

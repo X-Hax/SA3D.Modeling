@@ -21,7 +21,10 @@ namespace SA3D.Modeling.Mesh.Chunk.PolyChunks
 	[JsonConverter(typeof(JsonConverter))]
 	public sealed class StripChunk : SizedChunk
 	{
-		internal class JsonConverter : ChildJsonObjectConverter<PolyChunkType, StripChunk, PolyChunk>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : ChildJsonObjectConverter<PolyChunkType, StripChunk, PolyChunk>
 		{
 			private const string _ignoreLight = nameof(IgnoreLight);
 			private const string _ignoreSpecular = nameof(IgnoreSpecular);

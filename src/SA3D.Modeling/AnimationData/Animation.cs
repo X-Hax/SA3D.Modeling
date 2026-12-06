@@ -20,7 +20,10 @@ namespace SA3D.Modeling.AnimationData
 	[JsonConverter(typeof(JsonConverter))]
 	public class Animation : ILabel, IBinarySerializable<AnimationIOContext>, IAsciiSerializable<AsciiIOContext>
 	{
-		private class JsonConverter : SimpleJsonObjectConverter<Animation>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : SimpleJsonObjectConverter<Animation>
 		{
 			private const string _label = nameof(Label);
 			private const string _interpolationMode = nameof(InterpolationMode);

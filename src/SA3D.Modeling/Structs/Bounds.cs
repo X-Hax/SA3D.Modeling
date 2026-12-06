@@ -16,7 +16,10 @@ namespace SA3D.Modeling.Structs
 	[JsonConverter(typeof(JsonConverter))]
 	public struct Bounds : IEquatable<Bounds>, IBinarySerializable
 	{
-		private class JsonConverter : SimpleJsonObjectConverter<Bounds>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : SimpleJsonObjectConverter<Bounds>
 		{
 			private const string _position = nameof(Position);
 			private const string _radius = nameof(Radius);

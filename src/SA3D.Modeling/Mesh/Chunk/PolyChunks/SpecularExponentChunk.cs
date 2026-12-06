@@ -13,7 +13,10 @@ namespace SA3D.Modeling.Mesh.Chunk.PolyChunks
 	[JsonConverter(typeof(JsonConverter))]
 	public sealed class SpecularExponentChunk : BitsChunk
 	{
-		internal class JsonConverter : ChildJsonObjectConverter<PolyChunkType, SpecularExponentChunk, PolyChunk>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : ChildJsonObjectConverter<PolyChunkType, SpecularExponentChunk, PolyChunk>
 		{
 			private const string _specularExponent = nameof(SpecularExponent);
 

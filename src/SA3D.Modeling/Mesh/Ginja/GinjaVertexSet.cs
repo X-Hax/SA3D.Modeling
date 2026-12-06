@@ -24,7 +24,10 @@ namespace SA3D.Modeling.Mesh.Ginja
 	[JsonConverter(typeof(JsonConverter))]
 	public sealed class GinjaVertexSet : ICloneable, IBinarySerializable<IOContext>
 	{
-		private class JsonConverter : SimpleJsonObjectConverter<GinjaVertexSet>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : SimpleJsonObjectConverter<GinjaVertexSet>
 		{
 			private const string _data = "Data";
 			private const string _type = nameof(GinjaVertexSet.Type);

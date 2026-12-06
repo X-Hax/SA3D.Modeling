@@ -24,7 +24,10 @@ namespace SA3D.Modeling.Mesh.Chunk
 	[JsonConverter(typeof(JsonConverter))]
 	public sealed class VertexChunk : ICloneable, IBinarySerializable<IOContext>, IAsciiSerializable<ModelAsciiIOContext>
 	{
-		private class JsonConverter : SimpleJsonObjectConverter<VertexChunk>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : SimpleJsonObjectConverter<VertexChunk>
 		{
 			private const string _type = nameof(Type);
 			private const string _attributes = nameof(Attributes);

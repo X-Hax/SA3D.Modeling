@@ -25,7 +25,10 @@ namespace SA3D.Modeling.File
 	[JsonConverter(typeof(JsonConverter))]
 	public sealed class AnimationFile : IFileSerializable<AnimationFileIOContext>, IAsciiSerializable<AsciiIOContext>
 	{
-		private class JsonConverter : SimpleJsonObjectConverter<AnimationFile>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : SimpleJsonObjectConverter<AnimationFile>
 		{
 			private const string _njFile = nameof(NJFile);
 			private const string _animation = nameof(Animation);

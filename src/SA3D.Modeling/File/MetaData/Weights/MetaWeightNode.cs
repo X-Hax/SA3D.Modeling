@@ -17,7 +17,10 @@ namespace SA3D.Modeling.File.MetaData.Weights
 	[JsonConverter(typeof(JsonConverter))]
 	public struct MetaWeightNode : IEquatable<MetaWeightNode>, IBinarySerializable
 	{
-		private class JsonConverter : SimpleJsonObjectConverter<MetaWeightNode>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : SimpleJsonObjectConverter<MetaWeightNode>
 		{
 			private const string _nodeOffset = nameof(NodeOffset);
 			private const string _vertexWeights = nameof(VertexWeights);

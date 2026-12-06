@@ -14,7 +14,10 @@ namespace SA3D.Modeling.Mesh.Chunk.PolyChunks
 	[JsonConverter(typeof(JsonConverter))]
 	public sealed class BlendAlphaChunk : BitsChunk
 	{
-		internal class JsonConverter : ChildJsonObjectConverter<PolyChunkType, BlendAlphaChunk, PolyChunk>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : ChildJsonObjectConverter<PolyChunkType, BlendAlphaChunk, PolyChunk>
 		{
 			private const string _sourceBlendMode = nameof(SourceBlendMode);
 			private const string _destinationBlendMode = nameof(DestinationBlendMode);

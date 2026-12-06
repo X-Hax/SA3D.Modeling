@@ -19,7 +19,10 @@ namespace SA3D.Modeling.Mesh.Chunk.PolyChunks
 	[JsonConverter(typeof(JsonConverter))]
 	public sealed class MaterialBumpChunk : SizedChunk
 	{
-		internal class JsonConverter : ChildJsonObjectConverter<PolyChunkType, MaterialBumpChunk, PolyChunk>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : ChildJsonObjectConverter<PolyChunkType, MaterialBumpChunk, PolyChunk>
 		{
 			private const string _dir = nameof(Dir);
 			private const string _up = nameof(Up);

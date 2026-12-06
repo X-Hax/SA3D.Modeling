@@ -16,7 +16,10 @@ namespace SA3D.Modeling.File.MetaData.Blocks
 	[JsonConverter(typeof(JsonConverter))]
 	public sealed class WeightsMetaDataBlock : MetaDataBlock
 	{
-		internal class JsonConverter : ChildJsonObjectConverter<MetaDataBlockType, WeightsMetaDataBlock, MetaDataBlock>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : ChildJsonObjectConverter<MetaDataBlockType, WeightsMetaDataBlock, MetaDataBlock>
 		{
 			private const string _weights = nameof(Weights);
 
@@ -30,7 +33,7 @@ namespace SA3D.Modeling.File.MetaData.Blocks
 				{ _weights, new(PropertyTokenType.Array, null ) }
 			});
 
-
+			/// <inheritdoc/>
 			protected override bool CheckTypeMatches(MetaDataBlockType key)
 			{
 				return key == MetaDataBlockType.Weight;

@@ -16,7 +16,10 @@ namespace SA3D.Modeling.Mesh.Basic.Polygon
 	[JsonConverter(typeof(JsonConverter))]
 	public struct BasicMultiPolygon : IBasicPolygon
 	{
-		private class JsonConverter : SimpleJsonObjectConverter<BasicMultiPolygon>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : SimpleJsonObjectConverter<BasicMultiPolygon>
 		{
 			private const string _reversed = nameof(Reversed);
 			private const string _indices = nameof(Indices);

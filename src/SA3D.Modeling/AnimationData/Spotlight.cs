@@ -15,7 +15,10 @@ namespace SA3D.Modeling.AnimationData
 	[JsonConverter(typeof(JsonConverter))]
 	public struct Spotlight : IBinarySerializable
 	{
-		private class JsonConverter : SimpleJsonObjectConverter<Spotlight>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : SimpleJsonObjectConverter<Spotlight>
 		{
 			private const string _near = nameof(Near);
 			private const string _far = nameof(Far);

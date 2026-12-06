@@ -22,7 +22,10 @@ namespace SA3D.Modeling.Mesh.Chunk
 	[JsonConverter(typeof(JsonConverter))]
 	public sealed class ChunkMesh : MeshData
 	{
-		internal class JsonConverter : ChildJsonObjectConverter<MeshFormat, ChunkMesh, MeshData>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : ChildJsonObjectConverter<MeshFormat, ChunkMesh, MeshData>
 		{
 			private const string _vertexChunks = nameof(VertexChunks);
 			private const string _polyChunks = nameof(PolyChunks);

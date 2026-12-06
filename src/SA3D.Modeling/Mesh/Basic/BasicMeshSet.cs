@@ -24,7 +24,10 @@ namespace SA3D.Modeling.Mesh.Basic
 	[JsonConverter(typeof(JsonConverter))]
 	public sealed class BasicMeshSet : ICloneable, IBinarySerializable<IOContext>, IAsciiSerializable
 	{
-		private class JsonConverter : SimpleJsonObjectConverter<BasicMeshSet>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : SimpleJsonObjectConverter<BasicMeshSet>
 		{
 			private const string _materialIndex = nameof(MaterialIndex);
 			private const string _polygonType = nameof(PolygonType);

@@ -23,7 +23,10 @@ namespace SA3D.Modeling.Mesh.Basic
 	[JsonConverter(typeof(JsonConverter))]
 	public sealed class BasicMesh : MeshData
 	{
-		internal class JsonConverter : ChildJsonObjectConverter<MeshFormat, BasicMesh, MeshData>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : ChildJsonObjectConverter<MeshFormat, BasicMesh, MeshData>
 		{
 			private const string _positions = nameof(Positions);
 			private const string _normals = nameof(Normals);

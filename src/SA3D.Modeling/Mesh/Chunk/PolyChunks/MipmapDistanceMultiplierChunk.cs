@@ -13,7 +13,10 @@ namespace SA3D.Modeling.Mesh.Chunk.PolyChunks
 	[JsonConverter(typeof(JsonConverter))]
 	public sealed class MipmapDistanceMultiplierChunk : BitsChunk
 	{
-		internal class JsonConverter : ChildJsonObjectConverter<PolyChunkType, MipmapDistanceMultiplierChunk, PolyChunk>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : ChildJsonObjectConverter<PolyChunkType, MipmapDistanceMultiplierChunk, PolyChunk>
 		{
 			private const string _mipmapDistanceMultiplier = nameof(MipmapDistanceMultiplier);
 

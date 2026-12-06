@@ -22,7 +22,10 @@ namespace SA3D.Modeling.File
 	[JsonConverter(typeof(JsonConverter))]
 	public sealed class LevelFile : IFileSerializable
 	{
-		private class JsonConverter : SimpleJsonObjectConverter<LevelFile>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : SimpleJsonObjectConverter<LevelFile>
 		{
 			private const string _level = nameof(Level);
 			private const string _metaData = nameof(MetaData);

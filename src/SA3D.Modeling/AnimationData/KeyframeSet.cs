@@ -22,7 +22,10 @@ namespace SA3D.Modeling.AnimationData
 	[JsonConverter(typeof(JsonConverter))]
 	public sealed class KeyframeSet : IBinarySerializable<AnimationIOContext>, IAsciiSerializable<AnimationAsciiIOContext>
 	{
-		private class JsonConverter : SimpleJsonObjectConverter<KeyframeSet>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : SimpleJsonObjectConverter<KeyframeSet>
 		{
 			private const string _position = nameof(Position);
 			private const string _eulerRotation = nameof(EulerRotation);

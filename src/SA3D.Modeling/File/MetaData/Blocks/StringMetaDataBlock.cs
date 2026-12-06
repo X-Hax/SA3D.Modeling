@@ -12,7 +12,10 @@ namespace SA3D.Modeling.File.MetaData.Blocks
 	/// </summary>
 	public abstract class StringMetaDataBlock : MetaDataBlock
 	{
-		internal abstract class Base2JsonConverter<T> : ChildJsonObjectConverter<MetaDataBlockType, T, MetaDataBlock> where T : StringMetaDataBlock, new()
+		/// <summary>
+		/// Base json convertr
+		/// </summary>
+		public abstract class Base2JsonConverter<T> : ChildJsonObjectConverter<MetaDataBlockType, T, MetaDataBlock> where T : StringMetaDataBlock, new()
 		{
 			private const string _value = nameof(Value);
 

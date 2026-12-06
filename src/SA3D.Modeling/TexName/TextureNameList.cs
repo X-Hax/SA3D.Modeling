@@ -21,7 +21,10 @@ namespace SA3D.Modeling.TexName
 	[JsonConverter(typeof(JsonConverter))]
 	public sealed class TextureNameList : ILabel, IBinarySerializable<OffsetLUT>, IFileSerializable, IAsciiSerializable
 	{
-		private class JsonConverter : SimpleJsonObjectConverter<TextureNameList>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : SimpleJsonObjectConverter<TextureNameList>
 		{
 			private const string _label = nameof(Label);
 			private const string _textureNames = nameof(TextureNames);

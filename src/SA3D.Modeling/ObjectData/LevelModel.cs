@@ -20,13 +20,17 @@ namespace SA3D.Modeling.ObjectData
 	[JsonConverter(typeof(JsonConverter))]
 	public sealed class LevelModel : IBinarySerializable<IOContext>
 	{
-		private class JsonConverter : SimpleJsonObjectConverter<LevelModel>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : SimpleJsonObjectConverter<LevelModel>
 		{
 			private const string _model = nameof(Model);
 			private const string _modelBounds = nameof(ModelBounds);
 			private const string _surfaceAttributes = nameof(SurfaceAttributes);
 			private const string _blockBit = nameof(BlockBit);
 
+			/// <inheritdoc/>
 			public override ReadOnlyDictionary<string, PropertyDefinition> PropertyDefinitions { get; } = new(new Dictionary<string, PropertyDefinition>()
 			{
 				{ _model, new(PropertyTokenType.Object | PropertyTokenType.String, null) },

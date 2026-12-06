@@ -16,7 +16,10 @@ namespace SA3D.Modeling.Mesh.Chunk.Structs
 	[JsonConverter(typeof(JsonConverter))]
 	public struct ChunkCorner : IEquatable<ChunkCorner>
 	{
-		private class JsonConverter : SimpleJsonObjectConverter<ChunkCorner>
+		/// <summary>
+		/// Json converter
+		/// </summary>
+		public class JsonConverter : SimpleJsonObjectConverter<ChunkCorner>
 		{
 			private const string _index = nameof(Index);
 			private const string _texcoord = nameof(Texcoord);
